@@ -1,0 +1,5 @@
+threshold_bitrate,br0.125
+threshold_resolution,res1080
+go_dose_response,True
+P_beats_B_n_conditions,0
+n_subjects_sync,28
